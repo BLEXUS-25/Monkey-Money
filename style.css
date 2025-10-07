@@ -1,0 +1,370 @@
+@font-face {
+    font-family: poppins;
+    src: url(./Assets/poppins.regular.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins;
+    font-weight: 200;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+
+#screen-1 {
+    width: 100%;
+    height: 100%;
+    background-color: #111111;
+}
+
+#hero-image {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+#arrow1 {
+    position: absolute;
+    left: 25%;
+    top: 30%;
+    width: 150px;
+    height: 150px;
+}
+
+#navbar {
+    width: 100%;
+    height: 10%;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#menu {
+    display: flex;
+    gap: 20px;
+    background-color: #191919;
+    border-radius: 40px;
+    padding: 10px 30px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    gap: 20px;
+
+}
+
+
+#search button {
+    background-color: transparent;
+    color: white;
+    padding: 10px 30px;
+    border: 2px solid #d5f903;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+#search button:hover {
+    background-color: #d5f903;
+    color: black;
+}
+
+#search i:hover {
+    color: #d5f903;
+}
+
+#menu h3:hover {
+    color: #d5f903;
+}
+
+#center {
+    width: 100%;
+    padding: 50px;
+    line-height: 1.1;
+    position: relative;
+}
+
+#center>p {
+    text-align: center;
+    color: white;
+    font-size: 70px;
+}
+
+#center sub {
+    color: #d5f903;
+    font-size: 80px;
+    font-weight: 900;
+}
+
+#line1 {
+    font-weight: 100;
+}
+
+#line2 {
+    font-weight: 900;
+}
+
+
+
+#right-bar {
+    position: absolute;
+    right: 1%;
+    bottom: 10%;
+    width: 250px;
+    height: 500px;
+    font-size: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.block p,
+hr {
+    color: #d5f903;
+}
+
+.block p {
+    text-align: center;
+    font-size: 14px;
+}
+
+.plus {
+    color: #d5f903;
+}
+
+#left-bar {
+    position: absolute;
+    left: 5%;
+    top: 30%;
+    width: 250px;
+    height: 350px;
+    color: rgba(255, 255, 255, 0.612);
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px;
+    gap: 20px;
+}
+
+#circle-img {
+    position: relative;
+    height: 200px;
+    width: 200px;
+    border-left: 2px solid #d4f90349;
+    border-radius: 50%;
+    transform: rotate(20deg);
+}
+
+#circle-img img {
+    transform: rotate(-20deg) translate();
+    border-radius: 50%;
+    background: #272525;
+    margin-bottom: 20px;
+    height: 150px;
+    width: 150px;
+}
+
+#circle {
+    margin-top: 30px;
+    border: 15px solid #212123;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: #d5f903;
+    text-align: center;
+    padding: 10px;
+}
+
+#circle i {
+    color: black;
+    font-size: 45px;
+}
+
+
+/* SCREEN 2  */
+
+#screen-2 {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    padding: 50px;
+    overflow: hidden;
+}
+
+/* #arrow2 {
+    position: absolute;
+    left: 25%;
+    top: 30%;
+    width: 150px;
+    height: 150px;
+    z-index: 5;
+} */
+
+#top-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    padding: 10px 20px;
+}
+
+#info p {
+    color: #d5f903;
+}
+
+#navi button {
+    /* padding: 15px 15px; */
+    font-size: 40px;
+    width: 70px;
+    height: 70px;
+    border: 2px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#left-btn {
+    border: 2px solid rgb(86, 86, 86) !important;
+    background-color: black;
+    color: white;
+}
+
+#bank {
+    width: 100%;
+    height: 100%;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    margin: 10px 20px;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+.card-outer {
+    border: 2px solid rgb(63, 63, 63);
+    margin-bottom: 40px;
+    width: 250px;
+    height: 350px;
+    background-color: rgb(138, 122, 122);
+    border-radius: 10px;
+    background-color: #1b1c1e;
+    padding: 10px;
+    position: relative;
+}
+
+.card-info {
+    width: 285px;
+    height: 385px;
+    transform: scale(0.8) translate(-35px, -35px);
+    clip-path: path("M 0,20 A 20,20 0,0,1 20,0 L 115,0 175,45 L 265,45 A 20,20 0,0,1 285,65 L 285,365 A 20,20 0,0,1 265,385 L 175,385 L 175,360 A 15,15 0,0,0 160,345 L 0,345 L 0,20 Z");
+}
+
+.time {
+    color: rgba(255, 255, 255, 0.724);
+    text-align: left;
+    position: absolute;
+    right: 25px;
+    top: 15px;
+    font-size: 10px;
+}
+
+.c1 {
+    background: url(./Assets/NFT-1.jpg);
+    background-position: bottom;
+    background-size: cover;
+}
+
+.c2 {
+    background: url(./Assets/NFT-2.jpg);
+    background-position: bottom;
+    background-size: cover;
+}
+
+.c3 {
+    background: url(./Assets/NFT-3.jpg);
+    background-position: bottom;
+    background-size: cover;
+}
+
+.crypto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 88%;
+}
+
+.crypto img {
+    width: 25px;
+    height: 25px;
+}
+
+#btn-1 {
+    background-color: #1b1c1e;
+    color: white;
+    padding: 10px 40px;
+    border-radius: 8px;
+    box-shadow: 3px 3px 10px #00a9f4;
+    border: none;
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+#btn-2 {
+    background-color: #1b1c1e;
+    color: white;
+    padding: 10px 40px;
+    border-radius: 8px;
+    box-shadow: 3px 3px 10px #ffb9b7;
+    border: none;
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+#btn-3 {
+    background-color: #1b1c1e;
+    color: white;
+    padding: 10px 40px;
+    border-radius: 8px;
+    box-shadow: 3px 3px 10px #fa4121;
+    border: none;
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+#btn-1:hover {
+    color: #00a9f4;
+    scale: 0.9;
+}
+
+#btn-2:hover {
+    color: #ffb9b7;
+    scale: 0.9;
+}
+
+#btn-3:hover {
+    color: #fa4121;
+    scale: 0.9;
+}
